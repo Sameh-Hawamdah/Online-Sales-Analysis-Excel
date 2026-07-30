@@ -142,17 +142,11 @@ The following steps were performed:
 
 * Created additional columns:
 
-
-
-&#x20; * Year
-
-&#x20; * Month
-
-&#x20; * Quarter
-
-&#x20; * Day
-
-&#x20; * Month Period
+  * Year
+  * Month
+  * Quarter
+  * Day
+  * Month Period
 
 
 
