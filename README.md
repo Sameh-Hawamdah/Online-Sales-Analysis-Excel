@@ -1,12 +1,12 @@
-\# 📊 Online Sales Analysis Using Microsoft Excel
+# 📊 Online Sales Analysis Using Microsoft Excel
 
 
 
-\## 📌 Project Overview
+## 📌 Project Overview
 
 
 
-This project analyzes an online marketplace sales dataset using \*\*Microsoft Excel\*\*. The objective is to transform raw sales data into meaningful business insights through data cleaning, Pivot Tables, Pivot Charts, KPIs, and an interactive dashboard.
+This project analyzes an online marketplace sales dataset using **Microsoft Excel**. The objective is to transform raw sales data into meaningful business insights through data cleaning, Pivot Tables, Pivot Charts, KPIs, and an interactive dashboard.
 
 
 
@@ -18,43 +18,43 @@ The project demonstrates the complete data analysis workflow, from understanding
 
 
 
-\# 📂 Dataset Information
+# 📂 Dataset Information
 
 
 
-\* \*\*Dataset Name:\*\* Online Sales Dataset - Popular Marketplace Data
+* **Dataset Name:** Online Sales Dataset - Popular Marketplace Data
 
-\* \*\*Source:\*\* Kaggle
+* **Source:** Kaggle
 
-\* \*\*Time Period:\*\* 2024
+* **Time Period:** 2024
 
-\* \*\*Records:\*\* 240 sales transactions
+* **Records:** 240 sales transactions
 
-\* \*\*Columns:\*\* 9
-
-
-
-\### Dataset Features
+* **Columns:** 9
 
 
 
-\* Order ID
+### Dataset Features
 
-\* Date
 
-\* Category
 
-\* Product Name
+* Order ID
 
-\* Quantity
+* Date
 
-\* Unit Price
+* Category
 
-\* Total Price
+* Product Name
 
-\* Region
+* Quantity
 
-\* Payment Method
+* Unit Price
+
+* Total Price
+
+* Region
+
+* Payment Method
 
 
 
@@ -62,7 +62,7 @@ The project demonstrates the complete data analysis workflow, from understanding
 
 
 
-\# 🎯 Project Objectives
+# 🎯 Project Objectives
 
 
 
@@ -74,17 +74,17 @@ Specifically, the project aims to:
 
 
 
-\* Analyze overall sales performance.
+* Analyze overall sales performance.
 
-\* Identify the best-performing product categories.
+* Identify the best-performing product categories.
 
-\* Discover top-selling products.
+* Discover top-selling products.
 
-\* Compare sales performance across different regions.
+* Compare sales performance across different regions.
 
-\* Analyze sales trends over time.
+* Analyze sales trends over time.
 
-\* Understand customer payment preferences.
+* Understand customer payment preferences.
 
 
 
@@ -92,7 +92,7 @@ Specifically, the project aims to:
 
 
 
-\# ❓ Business Questions
+# ❓ Business Questions
 
 
 
@@ -118,7 +118,7 @@ This analysis answers the following business questions:
 
 
 
-\# 🧹 Data Cleaning
+# 🧹 Data Cleaning
 
 
 
@@ -130,29 +130,29 @@ The following steps were performed:
 
 
 
-\* Checked for missing values.
+* Checked for missing values.
 
-\* Checked for duplicate records.
+* Checked for duplicate records.
 
-\* Verified data types.
+* Verified data types.
 
-\* Standardized date format.
+* Standardized date format.
 
-\* Applied currency formatting.
+* Applied currency formatting.
 
-\* Created additional columns:
+* Created additional columns:
 
 
 
-&#x20; \* Year
+&#x20; * Year
 
-&#x20; \* Month
+&#x20; * Month
 
-&#x20; \* Quarter
+&#x20; * Quarter
 
-&#x20; \* Day
+&#x20; * Day
 
-&#x20; \* Month Period
+&#x20; * Month Period
 
 
 
@@ -164,7 +164,7 @@ The dataset was fully cleaned and prepared for analysis.
 
 
 
-\# 📊 Dashboard
+# 📊 Dashboard
 
 
 
@@ -172,71 +172,51 @@ The interactive dashboard was built using Microsoft Excel and includes:
 
 
 
-\### KPIs
+### KPIs
 
 
 
-\* Total Revenue
+* Total Revenue
 
-\* Total Orders
+* Total Orders
 
-\* Total Units Sold
+* Total Units Sold
 
-\* Average Order Value
+* Average Order Value
 
- \* Average Unit Price
-
-
-
-\### Visualizations
+* Average Unit Price
 
 
 
-\* Revenue by Category
-
-\* Revenue by Region
-
-\* Monthly Sales Trend
-
-\* Top Selling Products
-
-\* Payment Method Distribution
-
-\* Category Revenue Share
+### Visualizations
 
 
 
-\### Interactive Filters
+* Revenue by Category
+
+* Revenue by Region
+
+* Monthly Sales Trend
+
+* Top Selling Products
+
+* Payment Method Distribution
+
+* Category Revenue Share
 
 
 
-\* Region
-
-\* Category
-
-\* Payment Method
-
- \* Month
+### Interactive Filters
 
 
 
-\---
+* Region
 
+* Category
 
+* Payment Method
 
-\# 💡 Key Insights
-
-
-
-\* Electronics generated the highest revenue among all product categories.
-
-\* A small number of products contributed significantly to total sales.
-
-\* Sales performance varied across regions, indicating different market strengths.
-
-\* Credit Card was the most frequently used payment method.
-
-\* Monthly sales trends showed fluctuations that may indicate seasonal purchasing behavior.
+* Month
 
 
 
@@ -244,7 +224,27 @@ The interactive dashboard was built using Microsoft Excel and includes:
 
 
 
-\# 📈 Business Recommendations
+# 💡 Key Insights
+
+
+
+* Electronics generated the highest revenue among all product categories.
+
+* A small number of products contributed significantly to total sales.
+
+* Sales performance varied across regions, indicating different market strengths.
+
+* Credit Card was the most frequently used payment method.
+
+* Monthly sales trends showed fluctuations that may indicate seasonal purchasing behavior.
+
+
+
+\---
+
+
+
+# 📈 Business Recommendations
 
 
 
@@ -252,39 +252,17 @@ Based on the analysis:
 
 
 
-\* Increase inventory for high-performing products.
+* Increase inventory for high-performing products.
 
-\* Focus marketing campaigns on top-selling categories.
+* Focus marketing campaigns on top-selling categories.
 
-\* Expand sales strategies in high-performing regions.
+* Expand sales strategies in high-performing regions.
 
-\* Improve the visibility of lower-performing categories.
+* Improve the visibility of lower-performing categories.
 
-\* Continue supporting customers' preferred payment methods.
+* Continue supporting customers' preferred payment methods.
 
-\* Monitor monthly sales trends to improve inventory planning.
-
-
-
-\---
-
-
-
-\# 🛠 Tools Used
-
-
-
-\* Microsoft Excel
-
-\* Pivot Tables
-
-\* Pivot Charts
-
-\* Slicers
-
-\* Excel Functions
-
-\* Dashboard Design
+* Monitor monthly sales trends to improve inventory planning.
 
 
 
@@ -292,29 +270,21 @@ Based on the analysis:
 
 
 
-\# 💼 Skills Demonstrated
+# 🛠 Tools Used
 
 
 
-\* Data Cleaning
+* Microsoft Excel
 
-\* Data Preparation
+* Pivot Tables
 
-\* Data Transformation
+* Pivot Charts
 
-\* Data Analysis
+* Slicers
 
-\* Business Analysis
+* Excel Functions
 
-\* KPI Development
-
-\* Dashboard Design
-
-\* Data Visualization
-
-\* Insight Generation
-
-\* Business Recommendations
+* Dashboard Design
 
 
 
@@ -322,7 +292,37 @@ Based on the analysis:
 
 
 
-\# 📁 Project Structure
+# 💼 Skills Demonstrated
+
+
+
+* Data Cleaning
+
+* Data Preparation
+
+* Data Transformation
+
+* Data Analysis
+
+* Business Analysis
+
+* KPI Development
+
+* Dashboard Design
+
+* Data Visualization
+
+* Insight Generation
+
+* Business Recommendations
+
+
+
+\---
+
+
+
+# 📁 Project Structure
 
 
 
@@ -364,11 +364,11 @@ Online-Sales-Analysis-Excel/
 
 
 
-\# 📷 Dashboard Preview
+# 📷 Dashboard Preview
 
 
 
-> ![Dashboard](Images/Dashboard.png)
+![Dashboard](Images/Dashboard.png)
 
 
 
@@ -376,7 +376,7 @@ Online-Sales-Analysis-Excel/
 
 
 
-\# 🚀 Future Improvements
+# 🚀 Future Improvements
 
 
 
@@ -384,15 +384,15 @@ Future versions of this project may include:
 
 
 
-\* SQL analysis for querying larger datasets.
+* SQL analysis for querying larger datasets.
 
-\* Power BI interactive dashboard.
+* Power BI interactive dashboard.
 
-\* Python (Pandas) analysis.
+* Python (Pandas) analysis.
 
-\* Additional business KPIs.
+* Additional business KPIs.
 
-\* Advanced sales forecasting.
+* Advanced sales forecasting.
 
 
 
@@ -400,7 +400,7 @@ Future versions of this project may include:
 
 
 
-\## Author
+## Author
 
 
 
